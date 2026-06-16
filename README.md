@@ -68,3 +68,7 @@ Leave `VITE_GOOGLE_CLIENT_ID` blank to run Microsoft-only.
 Single-key shortcuts · Teams meeting toggle · contacts autocomplete ·
 multi-slot selection → meeting-time suggestions to clipboard · Calendly-style
 bookable office hours.
+
+## License
+
+MIT © 2026 Tristan Vouga — see [LICENSE](LICENSE).
